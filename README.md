@@ -2,7 +2,7 @@
 
 Companion materials for the international English edition by Alex Sander de Moura.
 
-This is the EN22-R04 computational development snapshot, based on the EN21-R05 manuscript. It contains the 16 English financial-platform modules, chapter examples, figure-generation scripts, synthetic sample data, 16 primary notebooks, 27 supplementary notebooks, and the automated regression suite. All 27 supplementary laboratories have been adapted from the pinned Brazilian sources and executed locally; primary notebook fidelity review remains pending; see [notebook crosswalk](docs/notebook-crosswalk.csv).
+This is the EN22-R05 computational release candidate, based on the EN21-R05 manuscript. It contains the 16 English financial-platform modules, chapter examples, figure-generation scripts, synthetic sample data, 16 primary notebooks, 27 supplementary notebooks, and the automated regression suite. All 27 supplementary laboratories have been adapted from the pinned Brazilian sources and executed locally; primary notebook fidelity review remains pending; see [notebook crosswalk](docs/notebook-crosswalk.csv).
 
 ## Quick start
 
@@ -77,7 +77,7 @@ JupyterLab is optional; install `jupyterlab` separately if needed. Alternatively
 
 ## Google Colab
 
-The English companion is published on GitHub. In Colab, upload the downloaded source ZIP, extract it into the runtime, and set the working directory to the extracted project root. Install required dependencies only if missing. Run the notebook cells in order. In a fresh Colab runtime, run `!git clone https://github.com/alexmoura2024/applied-financial-mathematics-python.git` followed by `%cd applied-financial-mathematics-python` in a setup cell. Install missing dependencies with `%pip install -r requirements.txt` only if needed. Actual execution in Google Colab has not yet been certified.
+Open a notebook using its Colab link and run the first setup cell. In a fresh Colab runtime it clones the official repository if no local checkout exists; locally it finds the extracted project root without network access. If dependencies are missing, run `%pip install -r requirements.txt` and rerun the setup cell. Existing checkouts are not silently updated: use a fresh runtime or explicitly select the intended revision. Run the remaining cells in order. Record the source revision and package versions. Actual execution in Google Colab has not yet been certified.
 
 ## Scope and provenance
 
