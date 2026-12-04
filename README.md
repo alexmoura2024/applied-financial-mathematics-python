@@ -2,7 +2,7 @@
 
 Companion materials for the international English edition by Alex Sander de Moura.
 
-This is the EN22-R02 computational development snapshot, based on the EN21-R05 manuscript. It contains the 16 English financial-platform modules, chapter examples, figure-generation scripts, synthetic sample data, 16 primary notebooks, 9 supplementary notebooks, and the automated regression suite. Supplementary notebooks are being reconciled with the Brazilian edition; see [notebook crosswalk](docs/notebook-crosswalk.csv).
+This is the EN22-R03 computational development snapshot, based on the EN21-R05 manuscript. It contains the 16 English financial-platform modules, chapter examples, figure-generation scripts, synthetic sample data, 16 primary notebooks, 19 supplementary notebooks, and the automated regression suite. Supplementary notebooks are being reconciled with the Brazilian edition; see [notebook crosswalk](docs/notebook-crosswalk.csv).
 
 ## Quick start
 
@@ -55,9 +55,20 @@ JupyterLab is optional; install `jupyterlab` separately if needed. Alternatively
 - [lab08 payment series](notebooks/lab08_payment_series.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab08_payment_series.ipynb)
 - [lab09 cash flows pandas](notebooks/lab09_cash_flows_pandas.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab09_cash_flows_pandas.ipynb)
 
+- [lab10 sac price](notebooks/lab10_sac_price.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab10_sac_price.ipynb)
+- [lab11 extra amortization cost](notebooks/lab11_extra_amortization_cost.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab11_extra_amortization_cost.ipynb)
+- [lab12 npv investments](notebooks/lab12_npv_investments.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab12_npv_investments.ipynb)
+- [lab13 npv scenarios](notebooks/lab13_npv_scenarios.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab13_npv_scenarios.ipynb)
+- [lab14 irr methods](notebooks/lab14_irr_methods.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab14_irr_methods.ipynb)
+- [lab15 mirr decisions](notebooks/lab15_mirr_decisions.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab15_mirr_decisions.ipynb)
+- [lab16 bcb indicators](notebooks/lab16_bcb_indicators.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab16_bcb_indicators.ipynb)
+- [lab17 fixed income bonds](notebooks/lab17_fixed_income_bonds.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab17_fixed_income_bonds.ipynb)
+- [lab18 spot forward curve](notebooks/lab18_spot_forward_curve.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab18_spot_forward_curve.ipynb)
+- [lab19 duration convexity](notebooks/lab19_duration_convexity.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab19_duration_convexity.ipynb)
+
 ## Google Colab
 
-The repository must first be available to the reader. In Colab, upload the downloaded source ZIP, extract it into the runtime, and set the working directory to the extracted project root. Install required dependencies only if missing. Run the notebook cells in order. In a fresh Colab runtime, run `!git clone https://github.com/alexmoura2024/applied-financial-mathematics-python.git` followed by `%cd applied-financial-mathematics-python` in a setup cell. Install missing dependencies with `%pip install -r requirements.txt` only if needed. Actual execution in Google Colab has not yet been certified.
+The English companion is published on GitHub. In Colab, upload the downloaded source ZIP, extract it into the runtime, and set the working directory to the extracted project root. Install required dependencies only if missing. Run the notebook cells in order. In a fresh Colab runtime, run `!git clone https://github.com/alexmoura2024/applied-financial-mathematics-python.git` followed by `%cd applied-financial-mathematics-python` in a setup cell. Install missing dependencies with `%pip install -r requirements.txt` only if needed. Actual execution in Google Colab has not yet been certified.
 
 ## Scope and provenance
 
@@ -74,3 +85,6 @@ Copyright Alex Sander de Moura. Distribution and reuse licensing remain to be de
 ## Local validation status
 
 The EN22-R01 snapshot passed 784 automated tests, 48 example scripts, 15 figure-generation scripts, and 16 primary notebooks (69 code cells). See [validation notes](docs/VALIDATION.md) and [execution results](docs/validation-results.csv). This is a local development snapshot, not a release certification.
+
+
+EN22-R03: 784 regression tests passed locally; supplementary labs 10–19 ran in fresh Jupyter kernels (23 code cells). The manuscript links to the repository and primary notebooks using QR codes. Live BCB retrieval and real Colab execution remain unverified.

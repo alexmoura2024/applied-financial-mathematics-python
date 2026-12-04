@@ -1,0 +1,11 @@
+path,status,code_cells,seconds,detail
+notebooks/lab10_sac_price.ipynb,PASS,2,3.46,Fresh Jupyter kernel; offline default.
+notebooks/lab11_extra_amortization_cost.ipynb,PASS,2,5.64,Fresh Jupyter kernel; offline default.
+notebooks/lab12_npv_investments.ipynb,PASS,2,3.08,Fresh Jupyter kernel; offline default.
+notebooks/lab13_npv_scenarios.ipynb,PASS,3,2.05,Fresh Jupyter kernel; offline default.
+notebooks/lab14_irr_methods.ipynb,PASS,2,1.91,Fresh Jupyter kernel; offline default.
+notebooks/lab15_mirr_decisions.ipynb,PASS,3,2.38,Fresh Jupyter kernel; offline default.
+notebooks/lab16_bcb_indicators.ipynb,PASS,2,2.2,Fresh Jupyter kernel; offline default.
+notebooks/lab17_fixed_income_bonds.ipynb,PASS,2,2.8,Fresh Jupyter kernel; offline default.
+notebooks/lab18_spot_forward_curve.ipynb,PASS,2,2.57,Fresh Jupyter kernel; offline default.
+notebooks/lab19_duration_convexity.ipynb,PASS,3,3.09,Fresh Jupyter kernel; offline default.
