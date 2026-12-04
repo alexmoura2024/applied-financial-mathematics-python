@@ -1,0 +1,10 @@
+path,status,code_cells,seconds,error
+notebooks/lab01_time_value.ipynb,PASS,3,3.71,
+notebooks/lab02_capitalization.ipynb,PASS,3,3.02,
+notebooks/lab03_bcb_data.ipynb,PASS,2,2.61,
+notebooks/lab04_equivalent_rates.ipynb,PASS,5,2.15,
+notebooks/lab05_calendars_di.ipynb,PASS,4,2.11,
+notebooks/lab06_receivables_discounts.ipynb,PASS,4,2.1,
+notebooks/lab07_inflation_real_rates.ipynb,PASS,4,2.18,
+notebooks/lab08_payment_series.ipynb,PASS,5,2.33,
+notebooks/lab09_cash_flows_pandas.ipynb,PASS,4,2.08,

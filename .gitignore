@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+validation/
+outputs/
+results_ch16/
+*.png
+*.pdf
+/*.csv

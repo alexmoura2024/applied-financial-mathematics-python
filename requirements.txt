@@ -1,0 +1,13 @@
+numpy
+matplotlib
+pytest
+nbformat
+nbclient
+ipykernel
+pandas
+
+numpy-financial
+
+scipy
+
+mpmath
