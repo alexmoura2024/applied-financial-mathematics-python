@@ -1,0 +1,9 @@
+path,status,code_cells,seconds
+notebooks/lab20_dividends_gordon.ipynb,PASS,3,5.44
+notebooks/lab21_fcff_wacc_valuation.ipynb,PASS,3,5.69
+notebooks/lab22_portfolio_returns.ipynb,PASS,3,4.21
+notebooks/lab23_var_es_scenarios.ipynb,PASS,4,4.85
+notebooks/lab24_monte_carlo_foundations.ipynb,PASS,4,3.1
+notebooks/lab25_stochastic_npv.ipynb,PASS,3,3.89
+notebooks/lab26_credit_investment_projects.ipynb,PASS,2,4.08
+notebooks/lab27_data_fixed_income_valuation.ipynb,PASS,3,4.22

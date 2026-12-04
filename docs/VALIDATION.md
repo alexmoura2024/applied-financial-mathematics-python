@@ -9,3 +9,6 @@
 - Previously stored notebook outputs were cleared from four notebooks after validation; all cell types and sources are identical to the validated inputs. No notebook code was changed.
 - Local execution used hypothetical data. No real Colab runtime, network data collection, fresh dependency installation, or remote GitHub Actions run was certified.
 - See `validation-results.csv` for the individual execution statuses. The 27 supplementary notebooks are planned, not included in this snapshot.
+
+## EN22-R04
+All 784 regression tests passed; new labs 20–27 executed in separate temporary working directories in fresh kernels (25 code cells). See `en22-r04-notebook-validation.csv`. Earlier CI run 47392974963 passed. Colab and optional network access are not certified.

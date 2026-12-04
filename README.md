@@ -2,7 +2,7 @@
 
 Companion materials for the international English edition by Alex Sander de Moura.
 
-This is the EN22-R03 computational development snapshot, based on the EN21-R05 manuscript. It contains the 16 English financial-platform modules, chapter examples, figure-generation scripts, synthetic sample data, 16 primary notebooks, 19 supplementary notebooks, and the automated regression suite. Supplementary notebooks are being reconciled with the Brazilian edition; see [notebook crosswalk](docs/notebook-crosswalk.csv).
+This is the EN22-R04 computational development snapshot, based on the EN21-R05 manuscript. It contains the 16 English financial-platform modules, chapter examples, figure-generation scripts, synthetic sample data, 16 primary notebooks, 27 supplementary notebooks, and the automated regression suite. All 27 supplementary laboratories have been adapted from the pinned Brazilian sources and executed locally; primary notebook fidelity review remains pending; see [notebook crosswalk](docs/notebook-crosswalk.csv).
 
 ## Quick start
 
@@ -66,6 +66,15 @@ JupyterLab is optional; install `jupyterlab` separately if needed. Alternatively
 - [lab18 spot forward curve](notebooks/lab18_spot_forward_curve.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab18_spot_forward_curve.ipynb)
 - [lab19 duration convexity](notebooks/lab19_duration_convexity.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab19_duration_convexity.ipynb)
 
+- [lab20 dividends gordon](notebooks/lab20_dividends_gordon.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab20_dividends_gordon.ipynb)
+- [lab21 fcff wacc valuation](notebooks/lab21_fcff_wacc_valuation.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab21_fcff_wacc_valuation.ipynb)
+- [lab22 portfolio returns](notebooks/lab22_portfolio_returns.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab22_portfolio_returns.ipynb)
+- [lab23 var es scenarios](notebooks/lab23_var_es_scenarios.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab23_var_es_scenarios.ipynb)
+- [lab24 monte carlo foundations](notebooks/lab24_monte_carlo_foundations.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab24_monte_carlo_foundations.ipynb)
+- [lab25 stochastic npv](notebooks/lab25_stochastic_npv.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab25_stochastic_npv.ipynb)
+- [lab26 credit investment projects](notebooks/lab26_credit_investment_projects.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab26_credit_investment_projects.ipynb)
+- [lab27 data fixed income valuation](notebooks/lab27_data_fixed_income_valuation.ipynb) · [Colab](https://colab.research.google.com/github/alexmoura2024/applied-financial-mathematics-python/blob/main/notebooks/lab27_data_fixed_income_valuation.ipynb)
+
 ## Google Colab
 
 The English companion is published on GitHub. In Colab, upload the downloaded source ZIP, extract it into the runtime, and set the working directory to the extracted project root. Install required dependencies only if missing. Run the notebook cells in order. In a fresh Colab runtime, run `!git clone https://github.com/alexmoura2024/applied-financial-mathematics-python.git` followed by `%cd applied-financial-mathematics-python` in a setup cell. Install missing dependencies with `%pip install -r requirements.txt` only if needed. Actual execution in Google Colab has not yet been certified.
@@ -75,7 +84,7 @@ The English companion is published on GitHub. In Colab, upload the downloaded so
 - Educational examples are hypothetical unless explicitly identified otherwise; they are not market quotes or personal financial recommendations.
 - Brazilian institutional examples preserve their context. The English API is intentionally separate from the Portuguese API.
 - The Portuguese companion is maintained at https://github.com/alexmoura2024/matematica-financeira-python. Its `main` commit inspected for the notebook inventory is `660ddd7c9f18ec2e55124dd99f5f9c16122ff771`.
-- `requirements-tested.txt` records the exact direct dependency versions tested locally, not a complete transitive lockfile. The CI workflow is proposed and has not yet been executed on GitHub.
+- `requirements-tested.txt` records the exact direct dependency versions tested locally, not a complete transitive lockfile. GitHub Actions runs for EN22-R02 and EN22-R03 completed successfully; EN22-R04 is subject to its own CI run.
 - The manuscript and private editorial reports are intentionally excluded from this companion repository.
 
 ## Copyright
@@ -88,3 +97,5 @@ The EN22-R01 snapshot passed 784 automated tests, 48 example scripts, 15 figure-
 
 
 EN22-R03: 784 regression tests passed locally; supplementary labs 10–19 ran in fresh Jupyter kernels (23 code cells). The manuscript links to the repository and primary notebooks using QR codes. Live BCB retrieval and real Colab execution remain unverified.
+
+EN22-R04: eight supplementary labs 20–27 ran in independent fresh Jupyter kernels (25 code cells); all 784 regression tests passed. Lab 27 retains its distinct source synthetic series without replacing the English sample dataset. The 43 current notebooks are now present. Offline execution only; primary fidelity, optional BCB network retrieval, Colab and print QR checks remain pending.
